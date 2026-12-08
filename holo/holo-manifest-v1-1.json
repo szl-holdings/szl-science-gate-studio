@@ -1,0 +1,20 @@
+{
+ "artifacts": [
+  ".gitattributes",
+  "README.md",
+  "SOURCE.json",
+  "app.py",
+  "assets",
+  "assets/szl-card",
+  "assets/szl-card/mesh-receipts.svg",
+  "assets/szl-card/org-context.svg",
+  "requirements.txt"
+ ],
+ "generated_utc": "2026-11-26T23:35:22Z",
+ "head": "a2c28271f957c134f3a86da90d0bff814a6d9ade",
+ "kind": "space",
+ "renderer": "device stdlib fibonacci-axon v11",
+ "repo": "SZLHOLDINGS/szl-science-gate-studio",
+ "schema": "szl-holo-card/v1.1-ds-sp",
+ "sig_namespace": "file"
+}
