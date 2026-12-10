@@ -1,1 +1,15 @@
-[object Object]
+{
+  "biological_validation": false,
+  "clinical_validation": false,
+  "data": "SYNTHETIC_ONLY",
+  "publisher_signature": "NOT_PROVIDED",
+  "schema": "szl.science-gate-hf-source/v1",
+  "sdk": "gradio",
+  "sdk_version": "6.20.0",
+  "source": "szl-holdings/scientific-evidence-gate",
+  "source_binding": "PINNED_INSTALL_NOT_A_SIGNED_ATTESTATION",
+  "source_commit": "0ee5c90e25778872d0fc7fc54e3e3ac200498309",
+  "source_install": "exact_git_commit",
+  "space": "SZLHOLDINGS/szl-science-gate-studio",
+  "training_authority": "NONE"
+}

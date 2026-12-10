@@ -1,0 +1,59 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 2166,
+      "sha256": "09d480dab203d9a14eea03b838f3acb526ffd8c9d5e36b8778b608fbd6ed124c"
+    },
+    "SOURCE.json": {
+      "bytes": 530,
+      "sha256": "8919cc3b3b0a0bbfe2e2ebca3540e24022763144beb6c897eda9f05895a7eba7"
+    },
+    "app.py": {
+      "bytes": 281,
+      "sha256": "69a44420578f1e7dced154aefe3825bffcd0324cbcf018661cabdf5684f49479"
+    },
+    "assets/holo_stats_3d.svg": {
+      "bytes": 6091,
+      "sha256": "ee11e3725d559e045c90936f0ab8ec4be9a4afa858841ab356257ad1e0ce6b75"
+    },
+    "assets/szl-card/mesh-receipts.svg": {
+      "bytes": 6007,
+      "sha256": "e2ec8f99d35ccdaa3a2a7d2efc1551f186e53012ff84b56dbc994b36fef659db"
+    },
+    "assets/szl-card/org-context.svg": {
+      "bytes": 1744,
+      "sha256": "cd7090a350bed6168133489b1f97e4968c0320d8961fec08e7d9950bfd6ea23f"
+    },
+    "holo/banner.svg": {
+      "bytes": 2014,
+      "sha256": "d4ba92866ef9692376ba8750b5a20da29b31d471e93ba94965f6e248e57276d0"
+    },
+    "holo/chain.svg": {
+      "bytes": 2261,
+      "sha256": "cae2ab76459169b4e0b56a7af1755043f243372ceebf745671d4b6745c91ca98"
+    },
+    "holo/holo-manifest-v1-1.json": {
+      "bytes": 492,
+      "sha256": "a3118907a28717af5344a1ff0b5cb1143e3a68de62c7885225feaff20e2e65e5"
+    },
+    "holo/holo-manifest-v1-1.json.sig": {
+      "bytes": 294,
+      "sha256": "e71c0a5571eb6c55ed41c7dfd328bd95347459911735fc1cd8c545359fb1e042"
+    },
+    "holo/metrics.svg": {
+      "bytes": 3969,
+      "sha256": "3c80bb607a54bf0a6b72c4bc0affdb0b97aa8cc4a785ddce803f20ca2745227e"
+    },
+    "holo/receipt-chain-3d-v1-1.svg": {
+      "bytes": 2070,
+      "sha256": "b41871bb742fe4e681ac887d96a559fd58df30b319b38b2364d97b4c2d6f88fb"
+    },
+    "requirements.txt": {
+      "bytes": 148,
+      "sha256": "c452b5c877d0214ba0347d6c9194001f557060c431757112bf5ed513229b2c6f"
+    }
+  },
+  "revision": "3a0707b492e9264a507910052998c1ade23ce7fb",
+  "schema": "space-lock/v1",
+  "source": "SZLHOLDINGS/szl-science-gate-studio"
+}
