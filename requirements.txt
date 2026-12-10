@@ -1,1 +1,2 @@
-[object Object]
+gradio==6.20.0
+scientific-evidence-gate @ git+https://github.com/szl-holdings/scientific-evidence-gate.git@0ee5c90e25778872d0fc7fc54e3e3ac200498309
