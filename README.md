@@ -14,6 +14,10 @@ short_description: Interactive synthetic evidence verifier
 
 # SZL Science Gate Studio
 <!-- HOLO3D:v1 -->
+## Scope and data boundary
+
+This Space is a synthetic-only public demonstration using independently copied, sealed synthetic fixtures. It contains no patient data or unpublished laboratory records and provides no biological or production validation.
+
 ## SZL Holo-Stats 3D
 
 ![SZL Holo-Stats 3D](assets/holo_stats_3d.svg)
@@ -47,3 +51,11 @@ freeze or signature and does not imply independent B1 reproduction.
 
 [GitHub protected source](https://github.com/szl-holdings/scientific-evidence-gate)
 · [SZL Holdings](https://github.com/szl-holdings)
+
+## What this is NOT
+
+- It does not perform model training, use a GPU, or run dynamic user code.
+- It does not use passwords, private data, internal endpoints, or cloud access credentials.
+- The Lutar arithmetic panel is a visitor-controlled WHAT-IF simulation, not an authenticated release gate.
+- It is separate from any partner-laboratory protocol freeze or signature and does not imply independent B1 reproduction.
+- It does not assert a resolved license identifier because the LICENSE contains Apache-2.0 text while the package metadata declares NOASSERTION.
